@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eStartup - Modern Landing Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-flex">
+    <div class="logo">
+      <span class="green">e</span>Startup
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li class="dropdown">
+        <a href="#">Services ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="#">Web Development</a></li>
+          <li><a href="#">UI/UX Design</a></li>
+          <li><a href="#">Marketing</a></li>
+        </ul>
+      </li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container hero-flex">
+    <div class="hero-text" data-aos="fade-right">
+      <h1>Modern Digital Startup</h1>
+      <p>We build powerful digital solutions for startups and growing businesses.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn primary">Get Started</a>
+        <a href="#" class="btn secondary">Watch Video</a>
+      </div>
+    </div>
+    <div class="hero-image" data-aos="fade-left">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80" alt="Startup workspace">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about" data-aos="fade-up">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>
+      We are a creative startup team delivering high-quality web development,
+      UI/UX design, and digital strategy services.
+    </p>
+  </div>
+</section>
+
+<section class="section bg-light" id="services">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card" data-aos="zoom-in" data-aos-delay="100">
+        <h3>Web Development</h3>
+        <p>Modern responsive websites using latest technologies.</p>
+      </div>
+      <div class="card" data-aos="zoom-in" data-aos-delay="200">
+        <h3>UI/UX Design</h3>
+        <p>Clean, user-focused interface and experience design.</p>
+      </div>
+      <div class="card" data-aos="zoom-in" data-aos-delay="300">
+        <h3>Digital Marketing</h3>
+        <p>SEO, branding and online marketing strategies.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="container">
+    <h2>Pricing Plans</h2>
+    <div class="grid">
+      <div class="price-card" data-aos="flip-left">
+        <h3>Basic</h3>
+        <h4>$19/mo</h4>
+        <p>Perfect for small startups.</p>
+        <a href="#" class="btn primary">Choose Plan</a>
+      </div>
+      <div class="price-card featured" data-aos="flip-left" data-aos-delay="200">
+        <h3>Pro</h3>
+        <h4>$49/mo</h4>
+        <p>Best for growing companies.</p>
+        <a href="#" class="btn primary">Choose Plan</a>
+      </div>
+      <div class="price-card" data-aos="flip-left" data-aos-delay="400">
+        <h3>Enterprise</h3>
+        <h4>$99/mo</h4>
+        <p>Advanced features & support.</p>
+        <a href="#" class="btn primary">Choose Plan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-light" id="contact">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <form class="contact-form" data-aos="fade-up">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Message"></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 eStartup. All Rights Reserved.</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+</body>
+</html>
